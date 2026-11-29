@@ -98,4 +98,8 @@ No es una cadena automática intercambiable: un mapa de profundidad, una malla y
 
 No todos estos repos son de uso comercial libre. Depth Anything V2 Small es Apache 2.0, pero sus modelos mayores son no comerciales; DUSt3R también es no comercial. VGGT distingue el checkpoint original del comercial. La implementación de referencia de Gaussian Splatting tiene licencia propia. Hunyuan3D 2.0 excluye UE, Reino Unido y Corea del Sur. Hay que revisar la variante concreta antes de un trabajo para clientes. Entrenar, generar geometría y renderizar pueden requerir GPU y memoria; que un visor funcione en navegador no traslada todo el cálculo al navegador.
 
+## Gráficos procedurales con shaders
+
+[[GLSL Studies]] reúne estudios de materiales, terrenos, vegetación y efectos ópticos hechos con GLSL ES 3.00 para WebGL2. Algunos son shaders de fragmento completos y otros son funciones que hay que ensamblar: no se cargan como modelos GLTF. Los independientes requieren un renderizador y sus uniformes de entrada, como `uResolution`; los controles de tiempo, cámara o iluminación dependen de cada estudio. Sirve como referencia para desarrollar efectos propios, no sustituye al motor de escena.
+
 #tipo/guia #tema/diseno/interfaces #tema/imagen-3d
