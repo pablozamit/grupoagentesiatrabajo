@@ -38,6 +38,20 @@ Curso completo de Dumble ([@Y0urDumble](https://x.com/Y0urDumble/status/21151649
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - estilos de cine hechos en código (~14k ⭐)
 - [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) - lista curada de skills de vídeo (~1.9k ⭐)
 
+## Variante gratuita: kit de Caesar (@caesarscales, dic-2026)
+
+Mismo formato Ricks Clips (personajes 2D planos sobre mundo 3D), pero con un kit gratuito para Claude (plan de 20 $/mes) en [stickstyle.pages.dev](https://stickstyle.pages.dev/) (sin email ni pago; pide seguir al autor en X). Post del 1-dic-2026 (~2.9k likes, ~6.9k guardados) y artículo «How To Make Viral 2.5D Stickman Animations With Claude» (24-nov). El autor analizó fotograma a fotograma 20 de los vídeos más vistos de un canal (~33.000 fotogramas; el canal publica 6 por semana, 100M de visualizaciones en 30 días, ~8M de media por vídeo).
+
+**Números medidos**: 96,6 % de los fotogramas tienen algo en movimiento (solo 3,4 % muertos); la cámara se mueve en el 83,5 %; ningún corte duro en el vídeo mediano; la imagen cambia cada ~2,1 s y algo nuevo empieza cada ~1 s; narración a ~3,67 palabras/s casi sin pausas.
+
+**Pipeline de 11 pasos**: guion (con la fórmula del estudio) → voz con ElevenLabs (una sola toma, avisa del coste en créditos; ffmpeg acelera un poco y recorta silencios) → tiempos por palabra con Whisper → personajes dibujados con código en un canvas HTML (círculos y líneas, no un generador de imágenes, así la cara no cambia entre planos; cada pose es un recorte plano y se aprueba una hoja de diseño antes de construir) → plan de cámara y posiciones por fotograma con three.js → mundo 3D en Blender con un script de Python (formas simples, luz de dibujo animado, contorno oscuro en todo) → render de fotogramas con EEVEE en tu GPU → efectos de sonido reales (Mixkit, Pixabay; ~8 cada 10 s, bajo la voz) → subtítulos de 1-2 palabras desde los tiempos de Whisper → montaje con ffmpeg (brillo suave en las caras, subtítulos, mezcla) → un .bat de Windows que ejecuta los pasos pesados (5, 7 y 10) en tu PC, no en la nube de Claude.
+
+**Reglas del kit** (55 en total; las del artículo): cada cláusula del guion lleva una acción y un movimiento de cámara (si no se puede actuar, se reescribe); el personaje hace lo que dice el narrador en esa palabra; la cara cambia de expresión cada 0,3-0,8 s; caras siempre blancas, sin tinte de luz; 3 o más personajes en pantalla en al menos un cuarto de los fotogramas; fondo siempre vivo (agua, humo, pájaros, multitudes); solo los personajes son 2D; cada sustantivo del guion tiene un visual; hoja de contacto (fotogramas sueltos de cada plano) antes del render para cazar planos vacíos.
+
+**Límites que reconoce el autor**: el kit no da ideas originales (las que sugiere Claude están muy recicladas), algunos vídeos fracasan igual, la voz gasta créditos de ElevenLabs y el render necesita una GPU decente; YouTube penaliza el contenido masivo repetitivo, así que cada vídeo debe cambiar historia y reparto.
+
+**Diferencia con el curso de Dumble**: Dumble usa Blender por MCP y voz propia grabada; el kit de Caesar dibuja los personajes por código, usa voz de ElevenLabs y reparte el trabajo pesado en un .bat local. Post: [x.com/caesarscales/status/2127835377755189335](https://x.com/caesarscales/status/2127835377755189335).
+
 ## Enlaces
 
 - **Curso (artículo de X):** [x.com/i/article/2115149367057256448](https://x.com/i/article/2115149367057256448)
