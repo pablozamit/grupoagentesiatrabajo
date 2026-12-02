@@ -38,6 +38,17 @@ anime({
 })
 ```
 
+## Novedades v5 (diciembre 2026): editor visual de animaciones
+
+Anime.js v5 añade un **editor visual de animaciones para la web** ([animejs.com/editor](https://animejs.com/editor)). Se instala en un servidor local con `npx @animatorkit/editor` y guarda cada cambio directamente en el código fuente (escribe código real de Anime.js, sin copiar y pegar ni exportar JSON).
+
+- Edición en vivo en el navegador, con modo acoplado que no tapa la web
+- Keyframes editables en la línea de tiempo, transformaciones 3D y comparación de versiones
+- Anima SVG, CSS 3D, layouts HTML, animaciones por scroll, objetos de Three.js y cualquier propiedad de un objeto JavaScript
+- Funciona con agentes de programación: el editor recoge los cambios del agente en el código y al revés (tras recargar)
+
+Fuente: [@JulianGarnier](https://x.com/JulianGarnier/status/2127813577386156501)
+
 ## Instalación
 
 ```bash
