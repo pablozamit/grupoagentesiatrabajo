@@ -14,6 +14,12 @@
 - Dos caminos en el README: Transformers (`torch 2.6.0`, `transformers 4.46.3`, script `infer_hf.py` que genera `output.svg`) o servidor **vLLM 0.33.0** (requiere parchear a mano el procesador de DeepSeek-OCR de vLLM).
 - Temperatura: determinista por defecto; 0-0,3 para CAD, diagramas y gráficos que exigen geometría y texto exactos.
 
+## Lanzador local de 1 clic (Pinokio)
+
+- @cocktailpeanut (creador de [Pinokio](https://pinokio.co), que ejecuta apps de IA en local gratis) publicó el 1-dic-2026 un **lanzador de 1 clic** de Unlimited-SVG para Pinokio.
+- Según él, funciona en **Mac, Linux y Windows** con unos **8 GB de VRAM en GPU NVIDIA**. Esto amplía el camino oficial del README (solo Linux x86-64 con NVIDIA y BF16) a otros sistemas, sin montar a mano Transformers ni vLLM (dato del autor del lanzador, no verificado).
+- El vídeo del post muestra al modelo dibujando la imagen en el lienzo como SVG.
+
 ## Relacionado
 
 - [[Unlimited-OCR]] - OCR de Baidu de documentos largos, misma familia de lanzamientos
