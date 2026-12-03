@@ -116,6 +116,17 @@ Su [estudio de 12.088 marcas en 14 mercados](https://gpt-insights.de/google-orak
 
 Límites: todos los valores salen del mismo modelo y sin búsqueda web, son relaciones y no causas, y miden recomendabilidad generada por el modelo, no recomendaciones reales. El cruce con visibilidad real en IA es débil: ρ 0,27 (137 retailers austriacos) y 0,22 (146 proveedores de software B2B), solo entre los ya visibles. Sirve como lectura de percepción de marca en un modelo, no como prueba de qué hace que te recomienden.
 
+## Search Console: informes de IA generativa
+
+Google anunció el 1-dic-2026 cuatro novedades en Search Console para medir la visibilidad en las funciones de IA generativa de Search (AI Overviews, AI Mode) y Discover ([Daniel Waisberg](https://x.com/danielwaisberg), Search Advocate de Google; [anuncio oficial](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)):
+
+- **Grupos de consultas de IA e impression share**: en el informe Search Console Insights, la sección «Consultas que llevan a tu sitio» pasa a tener dos tarjetas (todos los resultados y funciones de IA generativa). Agrupa consultas semánticamente parecidas (top, en subida, en bajada) y da impresiones e *impression share*: el % de respuestas de IA del grupo que incluyen al menos un enlace a tu propiedad, en 5 tramos (0-20 %, … 80-100 %) para grupos con más de 100 impresiones. No muestra consultas individuales por privacidad. Se despliega poco a poco a un subconjunto global de propiedades.
+- **Clics y CTR de IA**: los informes de rendimiento de IA generativa (Search y Discover) añaden clics y CTR medio, además de impresiones, con las mismas dimensiones que el informe de Rendimiento.
+- **Propiedades de plataforma**: los propietarios verificados de YouTube, Instagram, TikTok y X acceden a esos mismos informes de IA.
+- **Vista unificada con grupos de propiedades**: si la cuenta tiene propiedades web y de plataforma de la misma marca, Search Console las agrupa arriba del selector y muestra tráfico total de Google Search y rendimiento de IA en un solo sitio.
+
+Útil para GEO porque da datos propios de cuánto aparece y cuánto clica tu contenido en las respuestas de IA de Google, en lugar de inferirlo. Complementa [[Encontrar oportunidades de contenido con consultas de Search Console]].
+
 ## Relacionado
 
 - La nota hermana sobre datos: [[Estudio de AI Overviews (SE Ranking)]] — 82% de búsquedas con AI Overviews, autoridad > expertise, y por qué la IA no cita las páginas que rankean.
