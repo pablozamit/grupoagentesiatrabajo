@@ -26,5 +26,7 @@ Que un agente genere modelos y renders de piezas físicas sencillas (por ejemplo
 
 - [[Blender MCP]]: la alternativa de controlar Blender completo por MCP.
 - [[Stack 3D en web]]
+- [[Jolteon]]: renderizador 3D headless de la misma familia.
+- [[Hullyeah]]: limpieza y preparación de mallas 3D.
 
 #tipo/herramienta #tema/imagen-3d/modelado-3d #tema/agentes/integraciones
