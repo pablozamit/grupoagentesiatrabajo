@@ -13,7 +13,7 @@ No es open source OSI: se distribuye bajo la «Tencent Hunyuan 3D 2.1 Community 
 
 ## Relacionado
 
-- [[TRELLIS.2]], [[Budget3D]], [[Blender MCP]]
+- [[TRELLIS.2]], [[Budget3D]], [[Blender MCP]], [[Hy3D 3.6]]
 
 
 #tipo/modelo #tema/modelos #tema/imagen-3d
