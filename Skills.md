@@ -68,6 +68,7 @@
 |-------|----------|-------------|
 | **[[Create Blender Story Video]]** | Producción de vídeo con Blender, render recuperable y verificación del archivo final | [yoruuuchan/create-blender-story-video](https://github.com/yoruuuchan/create-blender-story-video) |
 | **HyperFrames skills** | Skills de composición animación y video (7+ skills: core, cli, media, creative, animation, registry, tailwind) | `npx hyperframes` |
+| **[[ui-wireframe-reveal]]** | Convierte una interfaz (frame de Figma o captura) en un clip de 8 s: el wireframe se dibuja, salen piezas de cristal y queda la UI terminada | `npx skills add https://github.com/willdphan/willphan-skills --skill ui-wireframe-reveal` |
 | **HyperFrames Music Video Skill** | Creación de vídeos musicales con HyperFrames | Integrada |
 | **Talking-Head-Recut** | Superpone tarjetas gráficas sincronizadas sobre talking-head videos | github.com/heygen-com/hyperframes/tree/main/skills/talking-head-recut |
 
