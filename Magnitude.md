@@ -9,6 +9,7 @@
 - Cada modelo viene con el **mejor drafter de decodificación especulativa** (MTP, DFlash o DSpark).
 - **KV cuantizado** (~mitad de memoria por agente, se libera al parar) y **prefix cache compartida** entre sesiones concurrentes para no degradarse.
 - Es una **app de escritorio** que expone modelos locales como endpoint y los conecta con el agente que ya usas: **Pi, OpenCode, Hermes, Codex** y más. Prompts, ficheros y modelos **no salen de tu máquina**.
+- **Reparto GPU + RAM + SSD**: puede repartir un modelo entre GPU, RAM y SSD para que modelos potentes corran en Macs y PCs corrientes. Se conecta con un clic al agente que ya usas.
 
 ## La vía que difundió el tuit
 
