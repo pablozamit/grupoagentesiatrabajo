@@ -1,0 +1,3 @@
+# Walzer
+
+**Walzer** ([github.com/DominikScholz/walzer](https://github.com/DominikScholz/walzer), demo y documentación en [dominikscholz.github.io/walzer](https://dominikscholz.github.io/walzer/)) es una herramienta gratuita de código abierto (licencia MIT) para hacer música con código, pensada para trabajar con IA: se escriben canciones en pocas líneas de JavaScript en un editor en vivo en el navegador, con una notación de patrones tipo Strudel o TidalCycles, instrumentos con samples y efectos de estudio, y después se reproducen en cualquier aplicación con un motor pequeño en Rust/WASM. Sus autores la describen como "el three.js del audio".
