@@ -54,5 +54,6 @@ Flujo de producción 3D completo como skills de agente: [[Blender Skills (EL4CTE
 
 Alternativa con imágenes de referencia y bocetos en el visor: [[BlendRelay MCP]]. Para crear materiales procedurales a partir de una foto: [[ShaderAgent]].
 
+Alternativa headless en Rust, mucho más ligera: [[Sculta]].
 
 #tipo/herramienta #tema/agentes #tema/imagen-3d
