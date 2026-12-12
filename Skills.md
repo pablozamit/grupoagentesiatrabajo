@@ -72,6 +72,8 @@
 | **HyperFrames Music Video Skill** | Creación de vídeos musicales con HyperFrames | Integrada |
 | **Talking-Head-Recut** | Superpone tarjetas gráficas sincronizadas sobre talking-head videos | github.com/heygen-com/hyperframes/tree/main/skills/talking-head-recut |
 
+**Animación de ejercicios:** [StickFit](https://dsrx.vercel.app/r/stickfit-reel-skill), de Deser, se centra en vídeos cortos de gimnasio con figuras animadas. La [adaptación documentada por Subclip](https://www.subclip.app/agent-skills/community/stickfit-reel) reutiliza el rig del kit en [[Blender MCP|Blender]] para comparar dos variantes de un ejercicio. Frente a [[Create Blender Story Video]], que cubre la producción 3D de principio a fin, este recurso aporta un rig y un formato concreto. La adaptación no identifica una licencia del kit original; conviene confirmarla antes de reutilizarlo.
+
 ### Diseño gráfico y generación
 
 | Skill | Qué hace | Instalación |
