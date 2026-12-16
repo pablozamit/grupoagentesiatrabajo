@@ -1,14 +1,28 @@
 # Shader Skills (gokayfem)
 
-**Shader Skills** ([github.com/gokayfem/shader-skills](https://github.com/gokayfem/shader-skills), MIT, ~700 ⭐) es una skill de código abierto para agentes de programación (Claude Code, Codex, Cursor, GitHub Copilot y Gemini CLI) que les ayuda a escribir, depurar y optimizar GLSL procedural para Shadertoy y WebGL2. Incluye una biblioteca de 197 funciones GLSL en 21 módulos (SDF y raymarching, ruido, domain warping, agua y óptica, terreno, nubes y volúmenes, iluminación PBR, color grading) verificadas en GPU, un bundler que resuelve las dependencias y genera un único archivo de shader listo para usar, un checker que detecta errores comunes de WebGL/GLSL y 27 estudios interactivos. Instalación: `npx skills add gokayfem/shader-skills`.
+[Shader Skills](https://github.com/gokayfem/shader-skills) enseña a agentes como [[Codex]] a crear, depurar y optimizar efectos visuales en GLSL para Shadertoy y WebGL2. La skill se llama **`shader-art-coding`**. Incluye una biblioteca de funciones, herramientas para reunir el código y sus dependencias en un archivo, un verificador y un visor HTML local. Se distribuye con licencia MIT.
 
-## Fuente
+## Cómo usarla en Codex
 
-- [Repositorio](https://github.com/gokayfem/shader-skills)
+Puedes pedirle a Codex que instale la skill desde [su carpeta en GitHub](https://github.com/gokayfem/shader-skills/tree/main/skills/shader-art-coding) o usar el siguiente comando para instalarla a nivel de usuario.
 
-## Relacionado
+```bash
+npx skills add gokayfem/shader-skills --skill shader-art-coding -a codex -g
+```
 
-- [[GLSL Studies]] (colección de estudios GLSL del mismo autor)
-- [[Claude Fable 5.2]] (con una imagen conceptual y estas skills escribió una escena completa como un único fragment shader; demo de @basakzsy, 1-dic-2026)
+Elige una referencia en [[GLSL Studies]] o describe el resultado que buscas. Por ejemplo, para la portada de una web puedes pedir lo siguiente.
 
-#tipo/skill #tema/programacion/web
+> Usa $shader-art-coding para crear un fondo de agua en WebGL2 a partir del ejemplo `coastal-water.glsl`. Quiero olas lentas en azul oscuro y el centro tranquilo para colocar un titular blanco. Deja controles para cambiar el color, la velocidad y la altura de las olas. Entrégame una vista previa HTML y una imagen fija para quien prefiera reducir el movimiento.
+
+## Qué comprobar antes de publicar
+
+Prueba la escena con el texto real encima y en un móvil. Si la animación pierde fluidez, compara el resultado al reducir la resolución interna del efecto sin cambiar la del texto.
+
+Los scripts usan Python 3. Sin `glslangValidator`, el verificador solo hace un análisis estático. Para comprobar que el shader funciona en el dispositivo de destino, abre la vista previa en un navegador con WebGL2.
+
+## Ejemplos relacionados
+
+- [[Claude Fable 5.2]] muestra cómo pasar de una imagen conceptual a una escena de lluvia con un coche en movimiento.
+- [[El vídeo es código]] explica cómo coordinar los planos con la música durante el montaje.
+
+#tipo/skill #tema/programacion/web #tema/programacion/desarrollo-con-ia

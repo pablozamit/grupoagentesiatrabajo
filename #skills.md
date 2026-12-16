@@ -8,6 +8,7 @@ Notas sobre skills instalables para agentes de IA:
 - [[UI Skills]] - Directorio de skills de UI/frontend
 - [[Compact Landing]] - Landing pages compactas tipo "tactile UI"
 - [[Ian Xiaohei Illustrations]] - Ilustraciones estilo Xiaohei para Codex
+- [[Shader Skills (gokayfem)]] - Crear y optimizar efectos visuales en GLSL para WebGL2 y Shadertoy
 - [[Agent-Reach]] - Acceso a 13 plataformas sociales
 - [[BrowserAct Skills]] - Navegación anti-detección
 - [[last30days]] - Búsqueda en paralelo en redes y foros
