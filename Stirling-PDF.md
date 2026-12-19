@@ -37,5 +37,7 @@ Luego abres `http://localhost:8080` y ya tienes el editor funcionando.
 
 Relacionado: [[Open Notebook]], [[Apify]], [[Firecrawl]]
 
+Para editar PDF desde una aplicación de escritorio o automatizarlo desde un agente vía MCP, véase [[Darkline]].
+
 
 #tipo/herramienta #tema/agentes
