@@ -12,6 +12,10 @@ Fuente: [LA NACION - La app Zapia ahora permite programar mensajes en WhatsApp](
 
 ## Alternativas sin la API oficial
 
+### wacli
+
+[[wacli]] conecta WhatsApp con agentes que pueden ejecutar comandos en la terminal. Permite buscar mensajes en una copia local del historial y enviar textos, archivos y notas de voz. Por ejemplo, un agente puede revisar solicitudes de presupuesto en modo de solo lectura y preparar borradores para que los apruebes.
+
 ### OpenWA
 
 El bookmark de [@liambraus](https://x.com/liambraus/status/2112176354909135306) presenta **OpenWA** como una API REST autoalojada y gratuita para enviar y recibir mensajes, gestionar varias sesiones, webhooks y un panel web, con conexiones anunciadas para n8n, Chatwoot y agentes mediante MCP. El post afirma 12,8k estrellas y un despliegue con Docker, pero en la captura no aparece el repositorio oficial: esas cifras y capacidades quedan atribuidas al anuncio hasta verificarlas.
@@ -76,6 +80,7 @@ Comparativa de librerías: [Best Open-Source WhatsApp Libraries (2026 Guide)](ht
 
 ## Elección rápida
 
+- Si el agente trabaja desde la terminal y necesita buscar en el historial local, usa **[[wacli]]**.
 - Quieres una API lista para Docker: **WAHA**
 - Quieres n8n, bots y flujos de negocio: **Evolution API**
 - Quieres programarlo a medida sin navegador: **Baileys**
