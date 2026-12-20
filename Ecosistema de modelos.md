@@ -103,4 +103,10 @@ Tiene un **plan gratuito** para explorar, pero los despliegues se cobran a nivel
 
 Z.ai llama a su enfoque *Generalized Coding*: usar código para resolver también tareas de vídeo, juegos, shaders 3D y CAD. Sus ejemplos son demostraciones del fabricante, no pruebas independientes. La comparación con modelos de 2-3 billones de parámetros y las velocidades anunciadas son afirmaciones de Z.ai; el experimento controlado de su blog corresponde a un modelo de 30B y no demuestra por sí solo el rendimiento del GLM-5.4 final. La empresa reconoce además que puede prolongar demasiado el razonamiento.
 
+## Modelos especializados en reescritura y detección de texto
+
+[[EcoHuman-1]] reescribe borradores para que suenen naturales. [[EcoSlop-9B]] estima si el texto es humano, generado por IA o reescrito para parecer humano. EcoGPT publicó ambos en Hugging Face. Los pesos se pueden descargar, pero eso no equivale a una licencia comercial: la ficha de EcoHuman-1 indica uso no comercial o de investigación bajo MRL-0.1; EcoSlop-9B usa la licencia de atribución de EcoGPT.
+
+En las pruebas que publicó Karsten Palmer, EcoHuman-1 obtuvo un 63 % en documentos de trabajo al exigir que el texto pasara GPTZero, conservara los hechos y estuviera bien escrito (18,5 % para Emulate-1). EcoSlop-9B detectó un 97 % de los ensayos de IA y un 61,4 % de los textos de IA reescritos para parecer humanos, en las condiciones de la comparativa. Los 16 ms por documento se midieron en una GPU local, frente a rivales consultados por API.
+
 #tipo/guia #tema/modelos
