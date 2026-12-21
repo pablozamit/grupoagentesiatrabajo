@@ -412,6 +412,8 @@ Ojo con la difusión: el post que la presentó la daba por gratuita, pero el REA
 
 A diferencia de herramientas como Remotion (que usan React), HyperFrames usa **HTML plano**. Esto hace que sea más fácil para un agente trabajar con él, porque los agentes ya saben escribir HTML sin necesidad de montar un proyecto React.
 
+Para decidir entre HTML y SVG, monta una tarjeta con un título largo y una cifra variable. En HyperFrames puedes ajustar la composición con CSS. En [[fframes]] puedes generar el gráfico desde Rust e identificar el elemento que hay que corregir en una captura.
+
 Relacionado: [[video-use]], [[OpenCut]], [[MoneyPrinterTurbo]], [[FFmpeg]], [[Open Design]]
 
 

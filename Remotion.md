@@ -4,4 +4,8 @@
 
 En [[Mapas animados para Shorts]] puedes practicar con una composición que recibe dos rutas como datos, calcula sus tiempos y actualiza la animación cuando cambia el ganador.
 
+## ¿React o Rust para una serie de vídeos?
+
+Si el gráfico ya existe como componente de React, prueba a reutilizarlo en Remotion. Si el proyecto parte de datos y trazados SVG, [[fframes]] ofrece un flujo en Rust con inspección desde la terminal. Compara cuánto tarda en verse una corrección en el mismo plano.
+
 #tipo/herramienta #tema/video/generacion

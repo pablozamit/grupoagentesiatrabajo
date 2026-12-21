@@ -28,6 +28,10 @@ El agente no puede ver ni oír el vídeo, pero puede medir:
 - **Mezcla voz/música** con `volumedetect` por tramos
 - **Alargar música** probando 3 estrategias (bucles, duplicar compases, empalmar en silencios)
 
+## Revisar una corrección en el mismo instante
+
+Con [[fframes]], guarda una captura del fotograma problemático y otra del mismo instante tras el cambio. Si el defecto aparece durante una transición, compara también una secuencia breve a ambos lados del corte. El informe de composición y las imágenes responden a preguntas distintas. El primero ayuda a localizar elementos y las segundas permiten juzgar la legibilidad y el movimiento.
+
 ## Stack técnico
 
 - **Remotion** — React → MP4 fotograma a fotograma

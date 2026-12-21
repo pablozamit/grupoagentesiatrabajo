@@ -56,4 +56,6 @@ Alternativa con imágenes de referencia y bocetos en el visor: [[BlendRelay MCP]
 
 Alternativa headless en Rust, mucho más ligera: [[Sculta]].
 
+Si ya has renderizado el modelo en Blender, puedes componer los rótulos y contadores con [[fframes]]. Así, cambiar una cifra del gráfico permite reutilizar el plano 3D cuando la geometría y la cámara siguen siendo válidas.
+
 #tipo/herramienta #tema/agentes #tema/imagen-3d
