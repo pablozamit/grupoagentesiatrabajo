@@ -52,6 +52,8 @@ Mismo formato Ricks Clips (personajes 2D planos sobre mundo 3D), pero con un kit
 
 **Diferencia con el curso de Dumble**: Dumble usa Blender por MCP y voz propia grabada; el kit de Caesar dibuja los personajes por código, usa voz de ElevenLabs y reparte el trabajo pesado en un .bat local. Post: [x.com/caesarscales/status/2127835377755189335](https://x.com/caesarscales/status/2127835377755189335).
 
+Antes de producir una serie, contrasta varios episodios y anota cuánto tardas en crear un escenario nuevo. [[Formatos de Shorts con agentes]] explica cómo comparar ese coste con los resultados de la serie.
+
 ## Enlaces
 
 - **Curso (artículo de X):** [x.com/i/article/2115149367057256448](https://x.com/i/article/2115149367057256448)

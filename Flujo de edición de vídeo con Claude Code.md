@@ -12,6 +12,8 @@ Un flujo de edición asistido por agente puede dividirse en pasos estables y rev
 
 Este orden separa decisiones editoriales de tareas mecánicas y evita renderizar el archivo final antes de cerrar el montaje.
 
+Para series recurrentes, guarda con cada montaje la primera imagen, la pregunta de apertura y los minutos de edición. Al revisar los resultados, aplica [[Formatos de Shorts con agentes]] para elegir el cambio del episodio siguiente.
+
 Ver también: [[Claude Code]] [[Claude Video]] [[El vídeo es código]] [[HyperFrames]]
 
 

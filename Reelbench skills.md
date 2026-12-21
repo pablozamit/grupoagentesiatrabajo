@@ -14,6 +14,10 @@ Imagen por un lado, storyboard por otro: toda la info se ajusta al corte (layout
 
 Página interactiva de **un archivo**: reproductor embebido que resalta la toma en sync, clic salta, doble clic abre offline, tabla buscable/filtrable con keyframes, ritmo y stats. Doble clic y abre sin servidor.
 
+## Comparar las aperturas de una serie
+
+Alinea dos tablas de planos por el inicio de cada vídeo. Marca cuándo se entiende la pregunta y cuándo aparece la primera demostración. Si una toma continúa después del tercer segundo, conserva su duración completa en la tabla. Usa esta comparación en [[Formatos de Shorts con agentes]].
+
 ## Recursos
 
 - Repo: [github.com/eternityspring/reelbench-skills](https://github.com/eternityspring/reelbench-skills)

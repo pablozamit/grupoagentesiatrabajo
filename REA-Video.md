@@ -9,6 +9,8 @@
 - Un `report.html` con frames por plano, evidencia, prompts, notas de cámara e iluminación, y el desglose de audio.
 - Opcionalmente se conecta un modelo con visión (Gemini o Doubao) para afinar la clasificación y obtener un prompt por plano; sin él, el agente revisa por sí mismo los planos dudosos si puede ver imágenes.
 
+Para comparar episodios, registra por separado los rasgos visibles y las inferencias sobre cómo se hicieron. Contrasta los rasgos comunes con un tercer vídeo siguiendo [[Formatos de Shorts con agentes]].
+
 ## Contexto
 
 El repositorio ronda las 6.000 estrellas (noviembre 2026) y se creó el 29 de octubre de 2026. La difundió un post de Riley Brown en X (10-nov-2026, hora española) que la describe como la skill que «descarga un vídeo de YouTube y analiza cada fotograma y la relación entre ellos para extraer el estilo de edición»; cuenta haberla probado con un vídeo de Kurzgesagt y reflexiona sobre usar vídeos descompuestos así para entrenar modelos. Esa lectura es suya: la herramienta se presenta de forma más amplia (procedencia por plano + plan de réplica).

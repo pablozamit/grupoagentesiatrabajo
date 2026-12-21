@@ -40,6 +40,12 @@ Cada ficha de contenido tiene **un tipo** —qué es— y uno o varios **temas**
 - Para videojuegos, explora [[Godot]] y [[Three.js]].
 - Para 3D con IA, consulta [[Personajes 3D jugables desde IA]].
 
+### Crear y evaluar una serie de Shorts
+
+1. Compara canales y elige una hipótesis con [[Formatos de Shorts con agentes]].
+2. Prepara un episodio original con [[Mapas animados para Shorts]] o sigue el [[Flujo de edición de vídeo con Claude Code]].
+3. Revisa la apertura y el tiempo de producción antes de planificar el siguiente episodio.
+
 ### Investigar con IA
 
 1. Empieza por [[RAG]] y [[LlamaCloud (parseo + MCP)]].

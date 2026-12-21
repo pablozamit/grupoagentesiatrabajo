@@ -42,6 +42,8 @@ npx skills add bradautomates/claude-video -g
 /watch video.mp4 --start 2:15 --end 2:45
 ```
 
+Para estudiar una serie, conserva el instante de cada captura y compara la misma ventana inicial en varios episodios. La ficha de observación de [[Formatos de Shorts con agentes]] ayuda a distinguir las constantes de una coincidencia.
+
 ## Relacionado
 
 - [[HyperFrames]] — Genera vídeos desde HTML, pensado para agentes
