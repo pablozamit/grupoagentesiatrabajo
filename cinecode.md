@@ -17,7 +17,7 @@ Unas 2.000 estrellas (noviembre 2026); creado el 3 de noviembre de 2026. El auto
 - **GitHub:** [github.com/sarpstar/cinecode](https://github.com/sarpstar/cinecode)
 - **Post en X:** [x.com/sarpstar/status/2119082994925211686](https://x.com/sarpstar/status/2119082994925211686)
 
-Relacionado: [[cinetic]], [[HyperFrames]], [[El vídeo es código]]
+Relacionado: [[cinetic]], [[HyperFrames]], [[El vídeo es código]], [[Cinematic Video Skill]] y [[ESCAPEMENT]]
 
 
 #tipo/skill #tema/video

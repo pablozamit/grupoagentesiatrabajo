@@ -74,7 +74,7 @@ El clip de 30s del hilo fue inspeccionado: transforma un prompt en calendario Da
 
 El README declara PolyForm Noncommercial 1.0.0 y prohíbe uso comercial de edición gratuita. Código visible no equivale a licencia abierta permisiva para entregar trabajos a clientes. No copiar la implementación ni usarla en anuncios/productos sin comprobar permiso aplicable. Las críticas del hilo sobre licencia importan; no confundir con MIT. La página Pro ofrece licencia comercial aparte, sin verificar aquí precio ni comprarla.
 
-Ver también: [[Claude Video]], [[HyperFrames]], [[OpenMontage]].
+Ver también: [[Claude Video]], [[HyperFrames]], [[OpenMontage]], [[Every Frame Is Code]] y [[Motion Lab]].
 
 
 #tipo/herramienta #tema/agentes #tema/video
