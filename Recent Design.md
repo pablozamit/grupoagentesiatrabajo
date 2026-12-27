@@ -34,7 +34,7 @@ Encaja con la familia de galerías de inspiración: [[Best Designs on X]], [[Dea
 
 - Inspiración y galerías: [[Best Designs on X]], [[Dead Simple Sites]], [[Mesh3D Gallery]]
 - Componentes UI: [[Uiverse]], [[21st.dev]], [[DesignTools.fyi]]
-- Diseño para agentes: [[Taste-Skill]], [[Landingfolio MCP]]
+- Diseño para agentes: [[Taste-Skill]], [[Landingfolio MCP]], [[Design Hub]], [[find-references]]
 
 
 #tipo/herramienta #tema/programacion/web #tema/diseno/interfaces

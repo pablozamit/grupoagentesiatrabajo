@@ -10,6 +10,7 @@
 ## Relacionado
 
 - [[Blender Skills (EL4CTEO)]], [[Blender MCP]], [[TRELLIS.2]]
+- [[Conceptual Smooth Rigging]] — skill de Blender que pide al agente tener en cuenta el entorno: contacto, apoyos y forma de las articulaciones
 
 
 #tipo/herramienta #tema/imagen-3d

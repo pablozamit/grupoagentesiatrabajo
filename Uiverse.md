@@ -8,5 +8,7 @@
 - Ideal para prototipar rápido sin escribir CSS desde cero
 - Inspiración para estilos y micro-interacciones
 
+Para piezas ASCII con prompt y código fuente, ver [[AsciiUI]].
+
 
 #tipo/herramienta #tema/programacion/web #tema/diseno/interfaces

@@ -16,7 +16,7 @@
 - Demos de producto, portfolios, proyectos Web3
 - Cualquier flujo donde tengas un vector y quieras darle volumen
 
-Relacionado: [[Valessa]] (similar pero con enfoque vidrio/iridiscencia, exporta a GLB), [[Three.js]], [[Mesh3D Gallery]]
+Relacionado: [[Valessa]] (similar pero con enfoque vidrio/iridiscencia, exporta a GLB), [[Three.js]], [[Mesh3D Gallery]], [[Mixfont SVG-1]]
 
 
 #tipo/herramienta #tema/agentes/navegacion-y-control #tema/diseno/interfaces

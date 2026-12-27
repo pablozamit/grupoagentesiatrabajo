@@ -31,6 +31,11 @@ PNG y MP4 animado hasta 4× resolución. Sin watermark.
 - Uso comercial permitido
 - Incluye Context.md para pegar en ChatGPT/Claude y controlar todos los estilos por prompt
 
+## Relacionado
+
+- [[AsciiUI]] — biblioteca de componentes y animaciones ASCII para webs, con licencia MIT
+- [[Dithered ASCII]]
+
 ---
 
 #tipo/herramienta #tema/agentes/navegacion-y-control #tema/diseno/interfaces

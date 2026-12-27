@@ -64,5 +64,8 @@ Notas sobre skills instalables para agentes de IA:
 - [[dream-loop]] - Bucle de autocrítica: el agente sueña la captura objetivo, construye y un crítico itera hasta clavarla (MIT)
 
 - [[Graphify]] - /graphify lee tu carpeta (código, PDFs, capturas) y devuelve un grafo de conocimiento consultable (Apache-2.0)
+- [[find-references]] - Busca referencias visuales con enlace a su fuente y las coloca en un lienzo
+- [[Stageshow]] - Interfaces de producto simuladas, fijas o animadas con cursor, en React
+- [[Conceptual Smooth Rigging]] - Skill de Blender para rigging y movimiento con contacto en el entorno
 
 # #skills

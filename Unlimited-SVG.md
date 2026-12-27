@@ -24,6 +24,8 @@
 
 - [[Unlimited-OCR]] - OCR de Baidu de documentos largos, misma familia de lanzamientos
 - [[Universal-DeepSeek-OCR-2]] - Versión portable del modelo base (DeepSeek-OCR)
+- [[Mixfont SVG-1]] - Generación de SVG editable desde prompt o imagen de referencia
+- [[Arrow 2]] - Vectorizar una imagen rasterizada a SVG
 
 
 #tipo/modelo #tema/modelos #tema/imagen-3d/imagen

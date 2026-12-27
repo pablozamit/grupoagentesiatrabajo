@@ -7,7 +7,7 @@ La plataforma ofrece una aplicación web y una API. La disponibilidad de la prue
 - [Aplicación de Quiver](https://app.quiver.ai/)
 - [Plataforma y API](https://platform.quiver.ai/)
 
-Ver también: [[3DSVG.Design]]
+Ver también: [[3DSVG.Design]], [[Mixfont SVG-1]], [[Unlimited-SVG]]
 
 
 #tipo/skill #tema/diseno/interfaces

@@ -30,6 +30,9 @@
 |-------|----------|-------------|
 | **Taste-Skill** (10 skills) | Skills para que los agentes diseñen con buen gusto | `npx skills add Leonxlnx/taste-skill` |
 | **UI Skills** (9+) | Directorio de skills de UI/UX para agentes | ui-skills.com |
+| **[[Extract Taste]]** | Extrae el lenguaje visual de una referencia a un lienzo en código | `npx skills add ibelick/skills` |
+| **[[find-references]]** | Busca referencias visuales con enlace a su fuente | `npx skills add ibelick/skills --skill find-references` |
+| **[[Stageshow]]** | Interfaces de producto simuladas, fijas o con cursor | `npx skills add benjitaylor/skills --skill stageshow` |
 | **Compact Landing** | Landing pages compactas, táctiles, premium | `npx skills add Danilaa1/compact-landing-skill` |
 | **Ian Xiaohei Illustrations** | Ilustraciones estilo Xiaohei para Codex | Repositorio específico |
 
@@ -61,6 +64,8 @@
 | **[[Papercraft]]** | Webs, juegos y animaciones 2D/3D con estética de papel recortado y desplegable | `npx skills add xikhar/papercraft` |
 | **Meng To Three.js Game Skills** | Skills completas para RPG isométrico con Three.js (cámara, VFX, combate, monstruos) | [github.com/MengTo/Skills](https://github.com/MengTo/Skills) |
 | **Three.js Awesome Graphics Agent Skills** | Ejemplos de gráficos 3D avanzados (F1, motos, hologramas) | `npx threejs-awesome-graphics-agent-skills@latest install --agent codex` |
+| **[[Conceptual Smooth Rigging]]** | Rigging y animación en Blender con contacto en el entorno | `npx skills add gokayfem/conceptual-smooth-rigging` |
+| **[[Shader Skills (gokayfem)]]** | Crear y optimizar shaders GLSL para WebGL2 y Shadertoy | `npx skills add gokayfem/shader-skills --skill shader-art-coding` |
 
 ### Video y animación
 
@@ -99,6 +104,10 @@
 - [[Marketing Skills]] — repositorio de 47 skills de marketing
 - [[Taste-Skill]] — framework de skills de diseño con buen gusto
 - [[UI Skills]] — directorio de skills de UI/frontend
+- [[Extract Taste]] — extrae el lenguaje visual de una referencia
+- [[find-references]] — tablero de referencias con fuente
+- [[Stageshow]] — demos de producto simuladas en React
+- [[Conceptual Smooth Rigging]] — rigging en Blender con el entorno
 - [[BrowserAct Skills]] — navegación sigilosa anti-bots
 - [[Compact Landing]] — landing pages compactas premium
 - [[Agent-Reach]] — acceso a 13 plataformas sociales

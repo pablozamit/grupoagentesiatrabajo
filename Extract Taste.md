@@ -21,7 +21,9 @@ Publicada el 4-dic-2026 (781k visualizaciones). Ibelick la probó con las webs d
 
 ## Relacionado
 
-Forma parte del repo de skills de Ibelick junto a `create-canvas`, `device-frames`, `filming-software`, `photographing-software` y `session-reels`. Ver [[UI Skills]] y [[Impeccable]].
+Forma parte del repo de skills de Ibelick junto a `create-canvas`, `device-frames`, `filming-software`, `photographing-software` y `session-reels`. En el mismo repositorio está [[find-references]], que reúne referencias con enlace a su fuente antes de extraer un lenguaje visual. Ver [[UI Skills]] y [[Impeccable]].
+
+La lista de skills de diseño publicada el 21-dic-2026 agrupa esta skill con [[find-references]], [[Stageshow]] y [[Design Hub]]: [publicación en X](https://x.com/i/status/2135034097663954949).
 
 
 #tipo/herramienta #tema/agentes #tema/diseno/inspiracion

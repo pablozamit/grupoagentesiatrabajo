@@ -23,6 +23,7 @@ Imágenes o animaciones que usan patrones de puntos estilo dithering renderizado
 ## Ver también
 
 - [[ASCII-Magic]] — herramienta que incluye estilos Dither + Characters
+- [[AsciiUI]] — componentes y animaciones ASCII listos para pegar en una web, con prompt que incluye el código
 
 
 #tipo/herramienta #tema/programacion/web #tema/diseno/interfaces

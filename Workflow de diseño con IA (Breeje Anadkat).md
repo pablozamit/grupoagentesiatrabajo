@@ -22,7 +22,7 @@ Es el mismo patrón que el flujo de Meng To ([[Meng To Three.js Game Skills]]: r
 
 - Skills que aceleran el paso 2: [[Skills de diseño (better-ui y emil-design-eng)]], [[Taste-Skill]]
 - Anti-slop visual: [[AI Critic Loop]]
-- Inspiración: [[Recent Design]], [[Dead Simple Sites]]
+- Inspiración: [[Recent Design]], [[Dead Simple Sites]], [[find-references]], [[Design Hub]]
 
 
 #tipo/herramienta #tema/programacion/desarrollo-con-ia #tema/diseno/interfaces
