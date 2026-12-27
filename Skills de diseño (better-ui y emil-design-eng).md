@@ -34,7 +34,9 @@ npx skills@latest add emilkowalski/skills
 
 - Framework anti-slop: [[Taste-Skill]]
 - Directorios de skills: [[UI Skills]], [[Open Design]]
-- Metodología con referencias: [[Workflow de diseño con IA (Breeje Anadkat)]]
+- Metodología con referencias: [[Workflow de diseño con IA (Breeje Anadkat)]], [[find-references]], [[Design Hub]]
+- Extraer un lenguaje visual: [[Extract Taste]]
+- Demos de producto simuladas: [[Stageshow]]
 - Generación 3D con frontier: [[Pietro Schirano (@skirano)]] (Fable 5 en webs cinematográficas)
 
 

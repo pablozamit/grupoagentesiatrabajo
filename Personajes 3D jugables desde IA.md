@@ -15,4 +15,6 @@ Workflow de [André Staltz](https://x.com/andrestaltz) (30/07/2026) para crear p
 - El **rigging** (esqueleto del personaje) y la **animación** los hace Claude Opus 5, no un humano
 - Los **MCP servers** del motor de juego ([[Godot]], Blender) son los que permiten que el agente meta el modelo final dentro del juego
 
+Para un rig que tenga en cuenta el decorado (agarres, apoyos y deformación), ver [[Conceptual Smooth Rigging]].
+
 #tipo/guia #tema/imagen-3d/animacion-3d #tema/videojuegos/desarrollo

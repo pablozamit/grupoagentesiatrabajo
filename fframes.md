@@ -12,6 +12,7 @@ Resulta útil cuando una misma animación debe adaptarse a datos distintos. Por 
 | [[Remotion]] | Ya tienes componentes de React que puedes reutilizar en el vídeo. | Una serie de informes con el mismo gráfico y cifras diferentes cada semana. |
 | [[HyperFrames]] | El equipo domina HTML, CSS y JavaScript y prefiere componer con elementos web. | Una explicación con tarjetas, rótulos animados y capturas de una interfaz. |
 | [[Blender MCP]] | Necesitas que el agente controle Blender para editar geometría, materiales, iluminación o cámaras. | Un despiece en 3D con primeros planos del interior de un mecanismo. |
+| [[Working History]] | Quieres un explicativo 3D narrado, renderizado en local con Python, GLSL y FFmpeg. | Una lección vertical sobre un mecanismo histórico, con piezas que se abren y se mueven. |
 
 Blender MCP conecta al agente con Blender. Puedes usarlo para preparar una escena y combinar el resultado con rótulos y gráficos en fframes.
 

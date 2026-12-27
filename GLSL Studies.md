@@ -12,6 +12,8 @@ La colección incluye 653 estudios repartidos en 44 categorías y 347 [demostrac
 
 Para adaptar un estudio, abre su miniatura, copia el enlace al archivo `.glsl` y pásaselo a [[Shader Skills (gokayfem)]] junto con el tamaño, los colores y el movimiento que buscas.
 
+[[Castle Editor]] adapta varias recetas de material de esta colección. [[Working History]] las usa, junto con [[Shader Skills (gokayfem)]], para explicativos 3D narrados.
+
 [Vídeo de presentación en X](https://x.com/thecreativesys/status/2132875833169658271)
 
 #tipo/coleccion #tema/diseno/inspiracion #tema/programacion/web

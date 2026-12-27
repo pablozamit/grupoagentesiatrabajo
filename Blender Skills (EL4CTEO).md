@@ -51,6 +51,7 @@ Instala por defecto en `~/.claude/skills` y `~/.agents/skills` (esta última la 
 - [[Cartwheel MCP]] - animar personajes con agentes sobre Blender
 - [[Personajes 3D jugables desde IA]] - flujo completo de imagen a personaje jugable
 - [[Hyper3D BANG Parts Skill]] - generar modelos 3D por partes animables como skill
+- [[Conceptual Smooth Rigging]] - skill de Blender para rigging y movimiento con contacto en el entorno
 
 
 #tipo/skill #tema/agentes #tema/imagen-3d

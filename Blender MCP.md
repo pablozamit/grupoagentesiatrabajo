@@ -52,6 +52,8 @@ Distribución mejorada con headless y benchmarks: [[Blender MCP Enhanced (bpy-de
 
 Flujo de producción 3D completo como skills de agente: [[Blender Skills (EL4CTEO)]].
 
+Para rigging y animación que respeten el contacto con el decorado: [[Conceptual Smooth Rigging]].
+
 Alternativa con imágenes de referencia y bocetos en el visor: [[BlendRelay MCP]]. Para crear materiales procedurales a partir de una foto: [[ShaderAgent]].
 
 Alternativa headless en Rust, mucho más ligera: [[Sculta]].

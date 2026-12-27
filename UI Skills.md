@@ -19,6 +19,7 @@
 - **emil-design-eng** — filosofía de diseño-ingeniería de Emil Kowalski
 - **12-principles-of-animation** — aplica los 12 principios de animación de Disney a interfaces web
 - **react-doctor** — detecta regresiones en seguridad, rendimiento y arquitectura React
+- **find-references** — de Ibelick: busca referencias visuales con enlace a su fuente. Ficha: [[find-references]]
 
 ## Cómo usar una skill
 
@@ -41,6 +42,8 @@ Comandos: `start` (routear a la skill mínima útil con `ui-skills-root`), `cate
 El [repositorio de Kargul](https://github.com/kargulstudio/sales-crm) contiene un starter Next.js 16, React 19 y Tailwind 4 con documentación de convenciones/optimización. La licencia actual consultada es MIT, aunque el [hilo de lanzamiento](https://x.com/marcelkargul/status/2106706492317671503) conserva preguntas sobre su ausencia inicial. No describirlo como CRM de producción completo solo por una interfaz pulida: comprobar persistencia, permisos, autenticación y mantenimiento en el código real.
 
 El autor atribuye el diseño a [better-ui](https://skills.sh/jakubkrehel/skills/better-ui) y [emil-design-eng](https://skills.sh/emilkowalski/skills/emil-design-eng). Son recursos de diseño verificables, no prueba de que todo dashboard se construya en dos días ni de un resultado garantizado del modelo citado. El vídeo muestra navegación de interfaz; no una auditoría de backend. Ver [[Checklist web vibecodeada]].
+
+Otras piezas del mismo flujo de diseño con agentes: [[Extract Taste]], [[Stageshow]] y [[Design Hub]].
 
 
 #tipo/herramienta #tema/agentes #tema/programacion/desarrollo-con-ia
