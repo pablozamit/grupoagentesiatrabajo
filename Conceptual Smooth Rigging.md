@@ -29,6 +29,6 @@ El rig editable de demostración (`Warrior.blend`, release v0.1.0) se abre en Bl
 - Rigging automático con un modelo: [[UniRig]]
 - Otras skills de Blender: [[Blender Skills (EL4CTEO)]], [[Blender MCP]]
 - Flujo de personaje jugable: [[Personajes 3D jugables desde IA]]
-- Otros trabajos de gokayfem: [[Castle Editor]], [[Working History]], [[Shader Skills (gokayfem)]]
+- Otros trabajos de gokayfem: [[Working History]], [[Shader Skills (gokayfem)]]
 
 #tipo/skill #tema/imagen-3d/animacion-3d #tema/agentes

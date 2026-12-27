@@ -45,7 +45,7 @@ Cada ficha de contenido tiene **un tipo** —qué es— y uno o varios **temas**
 1. Reúne referencias con [[find-references]] o [[Design Hub]] y extrae un lenguaje visual con [[Extract Taste]].
 2. Construye la interfaz con skills como [[Stageshow]], [[Taste-Skill]] o componentes de [[AsciiUI]].
 3. Si necesitas vectores, prueba [[Mixfont SVG-1]] o vectoriza con [[Arrow 2]].
-4. Para una escena en el navegador, abre [[Castle Editor]] y el [[Stack 3D en web]].
+4. Para una escena en el navegador, abre el [[Stack 3D en web]].
 5. Para rigging en Blender con contacto en el entorno, usa [[Conceptual Smooth Rigging]]; para un explicativo 3D narrado, [[Working History]].
 
 ### Crear y evaluar una serie de Shorts

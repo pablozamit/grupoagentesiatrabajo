@@ -36,6 +36,6 @@ Los cortes, el movimiento de fluidos y las trayectorias de fuerza son aproximaci
 
 - Shaders de base: [[Shader Skills (gokayfem)]], [[GLSL Studies]]
 - Otros pipelines de vídeo: [[fframes]], [[El vídeo es código]], [[Mapas animados para Shorts]]
-- Otros trabajos de gokayfem: [[Castle Editor]], [[Conceptual Smooth Rigging]]
+- Otros trabajos de gokayfem: [[Conceptual Smooth Rigging]]
 
 #tipo/herramienta #tema/video/generacion #tema/imagen-3d/animacion-3d

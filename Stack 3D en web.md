@@ -102,8 +102,6 @@ No todos estos repos son de uso comercial libre. Depth Anything V2 Small es Apac
 
 [[GLSL Studies]] reúne estudios de materiales, terrenos, vegetación y efectos ópticos hechos con GLSL ES 3.00 para WebGL2. Algunos son shaders de fragmento completos y otros son funciones que hay que ensamblar: no se cargan como modelos GLTF. Los independientes requieren un renderizador y sus uniformes de entrada, como `uResolution`; los controles de tiempo, cámara o iluminación dependen de cada estudio. Sirve como referencia para desarrollar efectos propios, no sustituye al motor de escena.
 
-[[Castle Editor]] es un ejemplo de escena WebGL2 jugable en el navegador: un castillo, terreno editable y 40 estilos, con shaders emparentados con [[Shader Skills (gokayfem)]] y [[GLSL Studies]].
-
 ## Modelos 3D gratuitos
 
 [[Polyfork]] ofrece un catálogo de modelos low poly gratuitos y parametrizables, listos para three.js u otros motores, que un agente puede consultar por MCP.
