@@ -32,6 +32,7 @@ Casos que cita la autora: 5k visitas/mes desde ChatGPT+Claude tras 3 meses de GE
 - Táctica parásita en LinkedIn: [[LinkedIn Pulse para GEO]]
 - Auditoría on-page para IAs: [[Best AEO Skill]]
 - Medir antes de actuar: [[Auditoría SEO]], [[GEO]]
+- Foto gratuita de visibilidad en ChatGPT y Perplexity: [[SpreadJam AEO Tools]]
 
 
 #tipo/herramienta #tema/marketing #tema/marketing/seo

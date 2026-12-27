@@ -25,6 +25,7 @@ Copias el skill y se lo das a tu agente (Claude Code, Cursor, etc.) como las dem
 
 - Plantilla de auditoría: [[Auditoría SEO]]
 - Skills de GEO: [[Best AEO Skill]], [[Marketing Skills]], [[NotFair Plugin]]
+- Herramientas gratuitas de AEO y `llms.txt`: [[SpreadJam AEO Tools]]
 - Entidades semánticas: [[Entity Map con Screaming Frog MCP]]
 
 

@@ -66,6 +66,7 @@ Cada ficha de contenido tiene **un tipo** —qué es— y uno o varios **temas**
 2. Explora herramientas de prospección y distribución en [[tags/tema/marketing]].
 3. Revisa [[Vender IA]] para ventas B2B.
 4. Para datos propios de Search Console, también de AI Overviews y AI Mode, lee [[MCP de Google Search Console]] y [[GEO]].
+5. Para una foto gratuita de visibilidad en ChatGPT y Perplexity, y para validar o generar `llms.txt`, usa [[SpreadJam AEO Tools]].
 
 ### Controlar un teléfono con un agente
 

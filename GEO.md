@@ -38,6 +38,7 @@ El resultado: `utm_source=chatgpt.com` en sus analytics.
 ## Skills y herramientas GEO
 
 - [[Best AEO Skill]] — audita y optimiza tu web para que las IAs te citen (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews). 33 recolectores, 4 vectores de análisis, correcciones automáticas.
+- [[SpreadJam AEO Tools]] — cinco herramientas gratuitas sin registro: visibilidad y competidores en ChatGPT y Perplexity, rastreadores de IA, y validador y generador de `llms.txt`.
 - [[Menciones en listicles y reviews (GEO)]] — menciones en reviews/listicles como fuente de citas de IA (CrowdReply + alternativas open-source de tracking GEO/AEO).
 - [[Auditoría SEO]] — plantilla de prompt para una auditoría técnica SEO completa (incluye fase GEO y cierre del ciclo de conversión).
 
@@ -133,6 +134,7 @@ Para leer esos datos desde un agente, la vía documentada es la API de Search Co
 
 - La nota hermana sobre datos: [[Estudio de AI Overviews (SE Ranking)]] — 82% de búsquedas con AI Overviews, autoridad > expertise, y por qué la IA no cita las páginas que rankean.
 - Datos propios de Search Console para un agente: [[MCP de Google Search Console]]
+- Herramientas gratuitas de visibilidad y `llms.txt`: [[SpreadJam AEO Tools]]
 - [[Marketing Skills]] (incluye OKF de Google), [[8 Prompts de Diseño para Agentes de IA]], [[#seo]]
 
 

@@ -57,6 +57,6 @@ Otras herramientas de la enciclopedia ya leen Search Console por su cuenta, por 
 - Informes de IA en Search Console: [[GEO]]
 - Consultas e indexación: [[Encontrar oportunidades de contenido con consultas de Search Console]], [[Indexación y rastreo de URLs en Google Search Console]]
 - Otras lecturas de Search Console: [[OpenSEO]], [[NotFair Plugin]]
-- Auditoría y AEO: [[Auditoría SEO]], [[Best AEO Skill]], [[Estudio de AI Overviews (SE Ranking)]]
+- Auditoría y AEO: [[Auditoría SEO]], [[Best AEO Skill]], [[Estudio de AI Overviews (SE Ranking)]], [[SpreadJam AEO Tools]]
 
 #tipo/herramienta #tema/agentes/integraciones #tema/marketing/seo
