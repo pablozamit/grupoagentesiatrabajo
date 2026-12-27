@@ -1,6 +1,6 @@
 # Pascal
 
-**Pascal** ([editor.pascal.app](https://editor.pascal.app), repo `pascalorg/editor`, MIT, 16k ⭐, 50k+ usuarios) es un **editor 3D de edificios open source en el navegador** ([[React Three Fiber]] + WebGPU): dibuja muros, amuebla, pinta materiales, pasea en primera persona, exporta GLB/OBJ/STL e incrusta el visor. "10x Revit", gratis. Hilos de [@pascal_app](https://x.com/pascal_app) (169k) y [@j_brissonneau](https://x.com/j_brissonneau) (CEO, 50k): **GPT-6 Astra × Pascal** + plugin **Bones** (rayos-X estructural: vigas, fontanería, HVAC según normativa del estado).
+**Pascal** ([editor.pascal.app](https://editor.pascal.app), repo `pascalorg/editor`, MIT, 16k ⭐, 50k+ usuarios) es un **editor 3D de edificios open source en el navegador** (React Three Fiber + WebGPU): dibuja muros, amuebla, pinta materiales, pasea en primera persona, exporta GLB/OBJ/STL e incrusta el visor. "10x Revit", gratis. Hilos de [@pascal_app](https://x.com/pascal_app) (169k) y [@j_brissonneau](https://x.com/j_brissonneau) (CEO, 50k): **GPT-6 Astra × Pascal** + plugin **Bones** (rayos-X estructural: vigas, fontanería, HVAC según normativa del estado).
 
 ## Piezas
 
@@ -17,8 +17,7 @@
 
 ## Relacionado
 
-- 3D web: [[Three.js]], [[React Three Fiber]], [[Stack 3D en web]]
-- Editor 3D colaborativo con MCP: [[PlayCanvas]]
+- 3D web: [[Three.js]], [[Stack 3D en web]]
 - Foto → asset: [[Mint 3D]], [[img2threejs]]
 - Agentes que modelan: [[Blender MCP]], [[Cartwheel MCP]]
 

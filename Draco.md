@@ -49,7 +49,6 @@ Ideal para desarrolladores web que quieren mostrar modelos 3D en páginas sin la
 - Repositorio oficial: [github.com/google/draco](https://github.com/google/draco)
 - Implementación JavaScript: [github.com/mrdoob/draco.js](https://github.com/mrdoob/draco.js)
 - Uso en Three.js: ver [[Three.js]]
-- Inspección y optimización completa de un GLB (Draco, Meshopt, texturas): [[glTF Transform]]
 
 
 #tipo/herramienta #tema/imagen-3d
