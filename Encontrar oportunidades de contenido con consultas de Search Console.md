@@ -15,5 +15,7 @@ Este filtro solo muestra consultas para las que el sitio ya apareció. Cero resu
 - [Filtros avanzados y regex del informe de rendimiento](https://support.google.com/webmasters/answer/17011165)
 - [Métricas y dimensiones del informe de rendimiento](https://support.google.com/webmasters/answer/7576553)
 
+Relacionado: [[GEO]], [[MCP de Google Search Console]], [[Indexación y rastreo de URLs en Google Search Console]]
+
 
 #tipo/guia #tema/programacion/web #tema/marketing/seo

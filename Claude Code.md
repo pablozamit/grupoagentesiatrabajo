@@ -29,6 +29,8 @@
 
 - [[AgentRouter]] - 100 $ de crédito API compatibles con Claude Code al registrarse con GitHub
 - [[Kilo Code]] - Alternativa open source con acceso a 500+ modelos
+- [[Buddy Android]] - Claude Code en un Android real, con lectura de pantalla, toques y escritura
+- [[MCP de Google Search Console]] - lectura de datos de Search Console desde un agente; interfaz no soportada
 
 
 #tipo/modelo #tema/agentes #tema/modelos

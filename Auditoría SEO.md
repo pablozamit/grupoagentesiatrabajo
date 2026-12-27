@@ -49,6 +49,7 @@ Aplicable a: SEO técnico, auditoría completa del sitio, crecimiento de búsque
 - [[Best AEO Skill]] — auditoría de presencia en IA (GEO Score) complementario
 - [[Jev (TypeSafe)]] — internal linking masivo como trabajo de clasificación: 586 páginas en 45 s por $0.21
 - [[#seo]] — hub de notas de la categoría
+- [[MCP de Google Search Console]] — datos de Search Console para un agente; interfaz no soportada
 
 
 ## Herramienta: jev-seo

@@ -127,9 +127,12 @@ Google anunció el 1-dic-2026 cuatro novedades en Search Console para medir la v
 
 Útil para GEO porque da datos propios de cuánto aparece y cuánto clica tu contenido en las respuestas de IA de Google, en lugar de inferirlo. Complementa [[Encontrar oportunidades de contenido con consultas de Search Console]].
 
+Para leer esos datos desde un agente, la vía documentada es la API de Search Console (`scope: generativeAi`). El MCP en `searchconsole.googleapis.com/mcp` respondía el 27-dic-2026; es una interfaz no soportada y está prevista su retirada. Detalle y límites: [[MCP de Google Search Console]].
+
 ## Relacionado
 
 - La nota hermana sobre datos: [[Estudio de AI Overviews (SE Ranking)]] — 82% de búsquedas con AI Overviews, autoridad > expertise, y por qué la IA no cita las páginas que rankean.
+- Datos propios de Search Console para un agente: [[MCP de Google Search Console]]
 - [[Marketing Skills]] (incluye OKF de Google), [[8 Prompts de Diseño para Agentes de IA]], [[#seo]]
 
 

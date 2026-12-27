@@ -65,6 +65,13 @@ Cada ficha de contenido tiene **un tipo** —qué es— y uno o varios **temas**
 1. Consulta [[Marketing Skills]] y las guías de [[SEO y GEO]].
 2. Explora herramientas de prospección y distribución en [[tags/tema/marketing]].
 3. Revisa [[Vender IA]] para ventas B2B.
+4. Para datos propios de Search Console, también de AI Overviews y AI Mode, lee [[MCP de Google Search Console]] y [[GEO]].
+
+### Controlar un teléfono con un agente
+
+1. Distingue nube, ADB y el móvil propio en [[Phone Use]].
+2. Para simuladores o un dispositivo ya conectado, usa [[Mobile MCP]].
+3. Para que el agente vea, pulse y escriba en un Android real sin PC, prueba [[Buddy Android]].
 
 ## Explorar el catálogo completo
 
