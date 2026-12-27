@@ -12,7 +12,7 @@ Amado Martin (@Amadomartin, SEO desde 1999) recomienda SEOTrends para comparar l
 
 ## Relacionado
 
-- [[OpenSEO]], [[ChatSEO]], [[GEO]], [[Auditoría SEO]]
+- [[OpenSEO]], [[ChatSEO]], [[GEO]], [[Auditoría SEO]], [[SpreadJam AEO Tools]]
 
 
 #tipo/herramienta #tema/agentes #tema/marketing/seo

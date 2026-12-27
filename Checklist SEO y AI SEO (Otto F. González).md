@@ -162,6 +162,7 @@ Date una vuelta por tu blog (si tienes uno), o mira las páginas que tienes en t
 
 - [[Auditoría SEO]] - Plantilla de prompt para auditoría técnica SEO completa + cierre del ciclo de conversión
 - [[GEO]] - Optimización para motores de generación AI (ChatGPT, Perplexity, Gemini, Claude)
+- [[SpreadJam AEO Tools]] - validador y generador gratuitos de `llms.txt`, más comprobación de rastreadores de IA
 - [[Jev (TypeSafe)]] - Internal linking masivo con un modelo de decisiones: 586 páginas en 45.1 s por $0.21
 - [[Entity Map con Screaming Frog MCP]] - Mapa de entidades con Claude + Spider v24 (MCP nativo)
 - [[Google goto links]] - Google interpone redirect en el SERP: qué rompe en rank trackers y atribución

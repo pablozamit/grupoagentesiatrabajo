@@ -24,6 +24,7 @@ Estas herramientas miden/optimizan tu propio contenido (tracking GEO/AEO). La pa
 
 - [[GEO]] - plan general de Generative Engine Optimization.
 - [[Best AEO Skill]] - auditoría on-page para que las IAs te citen.
+- [[SpreadJam AEO Tools]] - foto gratuita de qué marcas nombra la IA y qué sitios cita.
 - [[Jev (TypeSafe)]] - el internal linking masivo como trabajo de clasificación también lo automatiza Distribb (de los mismos fundadores que la tesis listicle).
 
 #tipo/guia #tema/marketing/seo

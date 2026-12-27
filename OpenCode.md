@@ -18,5 +18,6 @@ Ya existe la [app oficial de OpenCode en la App Store](https://apps.apple.com/us
 ## Relacionado
 
 - [[Orca]]: interfaz multisesión que se usa por encima de OpenCode.
+- [[Buddy Android]]: ejecuta OpenCode en el propio Android y le da herramientas para leer, pulsar y escribir en el teléfono.
 
 #tipo/herramienta #tema/programacion/desarrollo-con-ia #tema/agentes/integraciones

@@ -63,7 +63,7 @@ También incluye **`npx notfair@latest`**: una app local que convierte un objeti
 
 ## Relacionado
 
-- SEO y GEO: [[GEO]], [[Best AEO Skill]], [[Auditoría SEO]], [[Estudio de AI Overviews (SE Ranking)]]
+- SEO y GEO: [[GEO]], [[Best AEO Skill]], [[Auditoría SEO]], [[Estudio de AI Overviews (SE Ranking)]], [[MCP de Google Search Console]]
 - Marketing con agentes: [[Marketing Skills]], [[Cold Email]]
 - Skills instalables: [[Skills]], [[Oil-motion]]
 - Agentes: [[Claude Code]], [[Codex]], [[Hermes Agent]]

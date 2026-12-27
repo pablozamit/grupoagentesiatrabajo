@@ -19,6 +19,6 @@ El proyecto distingue servidor local de servicios de nube MobileNext; no se veri
 - [Repositorio y requisitos](https://github.com/mobile-next/mobile-mcp)
 - [Difusión y vídeo](https://x.com/midudev/status/2104210723408597366), no fuente de precio
 
-Ver también: [[MCP Server para desarrollo autónomo]], [[Stagehand]], [[Vibecoding]].
+Ver también: [[Phone Use]], [[Buddy Android]], [[MCP Server para desarrollo autónomo]], [[Stagehand]], [[Vibecoding]].
 
 #tipo/herramienta #tema/agentes

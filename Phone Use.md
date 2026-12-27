@@ -17,6 +17,7 @@ La conversación recuperada no responde en detalle a todas las preguntas de priv
 ## Relacionado
 
 - [[Mobile MCP]] — control local de simuladores y dispositivos conectados.
+- [[Buddy Android]] — agente en el propio Android: lee la pantalla, pulsa y escribe sin PC ni ADB en el uso habitual.
 - [[Baguette]] — granja headless de simuladores iOS.
 - [[WhatsApp personal para agentes de IA]] — integración no oficial con WhatsApp y sus riesgos.
 

@@ -36,4 +36,6 @@ noqa action swipe -d "Carrusel de onboarding, izquierda"
 noqa screenshot resultado.png
 ```
 
+Ver también: [[Phone Use]], [[Mobile MCP]], [[Buddy Android]].
+
 #tipo/herramienta #tema/programacion/pruebas #tema/agentes/navegacion-y-control

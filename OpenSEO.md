@@ -42,6 +42,7 @@ Sirve para centralizar datos SEO de varias fuentes y dejar que un agente los con
 - [[Auditoría SEO]]
 - [[Skills SEO gratis (TimSEO)]]
 - [[Entity Map con Screaming Frog MCP]]
+- Lectura directa de Search Console desde un agente: [[MCP de Google Search Console]]
 
 
 #tipo/skill #tema/agentes #tema/marketing/seo
