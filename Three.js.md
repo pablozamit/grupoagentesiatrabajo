@@ -33,10 +33,12 @@
 ## Relacionado
 
 - Para efectos de partículas GPU, ver [[Plume]]
-- Para comprimir modelos 3D antes de cargarlos en la web, ver [[Draco]]
+- Para comprimir modelos 3D antes de cargarlos en la web, ver [[Draco]] y [[glTF Transform]]
+- Para declarar la escena como componentes de React, ver [[React Three Fiber]]
 - Para una alternativa ligera (shaders en TypeScript, solo WebGPU), ver [[BroMetal]]
 - Para un ejemplo realista de Three.js con page-flip y detalle de librería, ver [[The Complete Shelf]]
 - Para landing pages de scroll con cámara que vuela (sin Three.js, con IA), ver [[scroll-world]]
+- Para un editor 3D colaborativo en el navegador, con MCP para agentes, ver [[PlayCanvas]]
 
 
 #tipo/herramienta #tema/diseno/interfaces #tema/imagen-3d #tema/programacion/web

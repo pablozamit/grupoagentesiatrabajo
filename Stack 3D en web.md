@@ -64,7 +64,9 @@ Diseño en Blender / Maya / Cinema 4D
 | Necesitas… | Usa |
 |------------|-----|
 | Renderizar cualquier cosa 3D en la web | [[Three.js]] |
-| Cargar modelos pesados rápido | [[Draco]] |
+| Declarar la escena como componentes de React | [[React Three Fiber]] |
+| Cargar modelos pesados rápido | [[Draco]] o [[glTF Transform]] |
+| Montar y publicar una escena en un editor del navegador | [[PlayCanvas]] |
 | Fuegos artificiales, humo, chispas, partículas a alta escala | [[Plume]] |
 | Ideas de qué es posible y código para copiar | [[Whitespace Experiments]] |
 
@@ -78,7 +80,7 @@ Diseño en Blender / Maya / Cinema 4D
 ## Recursos para empezar
 
 1. Lee [[Three.js]] y sigue los ejemplos oficiales de threejs.org
-2. Descarga un modelo GLTF de prueba y comprímelo con [[Draco]]
+2. Descarga un modelo GLTF de prueba y comprímelo con [[Draco]] o [[glTF Transform]]
 3. Si quieres efectos, instala [[Plume]] sobre Three.js
 4. Para inspirarte, hojea [[Whitespace Experiments]] y copia un experimento
 
@@ -102,7 +104,7 @@ No todos estos repos son de uso comercial libre. Depth Anything V2 Small es Apac
 
 [[GLSL Studies]] reúne estudios de materiales, terrenos, vegetación y efectos ópticos hechos con GLSL ES 3.00 para WebGL2. Algunos son shaders de fragmento completos y otros son funciones que hay que ensamblar: no se cargan como modelos GLTF. Los independientes requieren un renderizador y sus uniformes de entrada, como `uResolution`; los controles de tiempo, cámara o iluminación dependen de cada estudio. Sirve como referencia para desarrollar efectos propios, no sustituye al motor de escena.
 
-[[Castle Editor]] es un ejemplo de escena WebGL2 jugable en el navegador: un castillo, terreno editable y 40 estilos, con shaders emparentados con [[Shader Skills (gokayfem)]] y [[GLSL Studies]].
+Para montar la escena en React, [[React Three Fiber]] expresa Three.js como componentes. Si el flujo es un editor colaborativo en el navegador, [[PlayCanvas]] cubre escena, scripts y publicación. Antes de publicar un GLB, [[glTF Transform]] inspecciona y comprime geometría y texturas.
 
 ## Modelos 3D gratuitos
 

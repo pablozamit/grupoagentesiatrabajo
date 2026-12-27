@@ -24,7 +24,6 @@ Los scripts usan Python 3. Sin `glslangValidator`, el verificador solo hace un a
 
 - [[Claude Fable 5.2]] muestra cómo pasar de una imagen conceptual a una escena de lluvia con un coche en movimiento.
 - [[El vídeo es código]] explica cómo coordinar los planos con la música durante el montaje.
-- [[Castle Editor]] usa funciones de hash y ruido de esta skill en un editor 3D de castillos en el navegador.
 - [[Working History]] renderiza explicativos 3D narrados en local a partir de esta skill y de [[GLSL Studies]].
 
 #tipo/skill #tema/programacion/web #tema/programacion/desarrollo-con-ia
