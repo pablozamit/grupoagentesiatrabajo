@@ -132,6 +132,7 @@ No es local pero es el mismo principio: pagar solo cuando toca.
 - [[MLC Chat]] — modelos locales en Android
 - [[NanoBot]] — modelo tiny para CPU
 - [[Ecosistema de modelos]] — comparativa general
+- [[Soma]] — adaptar el modelo local con paquetes `.soma` sin mutar los pesos base
 
 ---
 

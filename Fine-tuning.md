@@ -24,6 +24,7 @@ Relato de Crstian ([@crstiax](https://x.com/crstiax)) aprendiendo fine-tuning de
 
 - [[LTX Trainer]] - entrenar un modelo de vídeo propio sin programar, con un agente
 - [[Laboratorio de IA local (2 GPU)]] - infraestructura local para modelos
+- [[Soma]] - adaptar un modelo local con adaptadores sin fusionar, sin mutar los pesos base
 
 ## Fuente
 

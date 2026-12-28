@@ -24,6 +24,8 @@ Una vez que sabes qué modelo quieres, hay dos caminos:
 
 Ambos soportan los modelos punteros del mercado. Otra puerta local popular: [[LM Studio]], app de escritorio (Mac/Windows/Linux) con servidor local compatible con la API de OpenAI — es la vía con la que @xeophon corre [[Gemma 4]] E4B 24/7 en su Mac.
 
+Si ya tienes el modelo en local y quieres añadir comportamientos modulares sin mutar los pesos base, [[Soma]] empaqueta adaptadores, tablas de hechos y rollback sobre ese mismo servidor.
+
 ### 3. Orquestar el modelo desde un agente → [[Kilo Code]]
 
 [[Kilo Code]] es un **agente de código open source** que consume modelos de [[OpenRouter]] (o cualquier otra API):
@@ -93,7 +95,7 @@ Tiene un **plan gratuito** para explorar, pero los despliegues se cobran a nivel
 
 - **Solo quieres probar IA**: ve directo a [[AI Studio]] (gratis, navegador)
 - **Solo quieres escribir mejor código**: [[Kilo Code]] con sus modelos gratuitos rotatorios
-- **Solo quieres ejecutarlo todo local**: [[Ollama]] + un cliente de chat. Si tu GPU es modesta, [[AirLLM]] te permite correr modelos de hasta 405B en 8GB de VRAM cargando una capa a la vez
+- **Solo quieres ejecutarlo todo local**: [[Ollama]] + un cliente de chat. Si tu GPU es modesta, [[AirLLM]] te permite correr modelos de hasta 405B en 8GB de VRAM cargando una capa a la vez. Para adaptar ese modelo local sin tocar los pesos base, ver [[Soma]]
 - **Solo quieres un asistente 24/7**: [[Hermes Agent]] (ya viene con 300+ modelos por OpenRouter)
 
 
