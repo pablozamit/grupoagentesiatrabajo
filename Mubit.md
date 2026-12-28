@@ -29,6 +29,7 @@ Los modelos como infraestructura programable: un agente orquestador identifica l
 ## Relacionado
 
 - La alternativa clásica para especializar modelos: [[Fine-tuning]]
+- Adaptar un modelo local sin mutar los pesos base: [[Soma]]
 - Ejecutar modelos en local: [[Ollama]]
 
 

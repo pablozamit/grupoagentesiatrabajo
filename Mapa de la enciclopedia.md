@@ -33,6 +33,7 @@ Cada ficha de contenido tiene **un tipo** —qué es— y uno o varios **temas**
 1. Revisa [[Ecosistema de modelos]] para entender las opciones.
 2. Prueba [[Ollama]] o [[LM Studio]].
 3. Explora los modelos en [[tags/tema/modelos]].
+4. Para adaptar un modelo local sin mutar los pesos base, lee [[Soma]].
 
 ### Crear algo visual o un videojuego
 

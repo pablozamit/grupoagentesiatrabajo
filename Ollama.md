@@ -175,6 +175,7 @@ Puedes ejecutar modelos pequeños, pero será **muy lento** (10-50x más lento).
 ## Relacionado
 
 - [[AirLLM]] — para modelos enormes (70B-405B) en GPUs pequeñas, capa a capa
+- [[Soma]] — adaptar un modelo local con paquetes `.soma` sin mutar los pesos base
 
 
 

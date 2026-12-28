@@ -28,6 +28,6 @@ El artículo de dos GPUs citado en el hilo es otra configuración: 4080 SUPER + 
 
 ## Relacionado
 
-- [[Ollama]], [[Kilo Code]], [[Open WebUI]], [[Estrategia 90-10 Local]]
+- [[Ollama]], [[Kilo Code]], [[Open WebUI]], [[Estrategia 90-10 Local]], [[Soma]]
 
 #tipo/modelo #tema/agentes #tema/modelos

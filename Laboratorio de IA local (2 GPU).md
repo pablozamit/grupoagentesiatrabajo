@@ -33,7 +33,7 @@ Rutas de arranque del autor: 12-16 GB para modelos de 7B a 14B; 24 GB cómodo pa
 
 ## Relacionado
 
-- [[llama.cpp]], [[Ollama]], [[LM Studio]], [[Ecosistema de modelos]]
+- [[llama.cpp]], [[Ollama]], [[LM Studio]], [[Ecosistema de modelos]], [[Soma]]
 - Contexto: [[Ahmad Osman (@TheAhmadOsman)]]
 
 
